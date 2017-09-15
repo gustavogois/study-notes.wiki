@@ -12,3 +12,9 @@ Using a technology called Hypervisor (https://en.wikipedia.org/wiki/Hypervisor),
 
 It´s a good idea! So, what´s the problem? Well, to first, each virtual machine needs your own operational system. And we know that OS has a considerable cost (RAM, disk, processing). In addition also, we have a considerable configuration costs (ports, libraries, security, etc.).
 
+## Containers
+
+Containers also run on OSs too, but they don't need their own OSs, they share the OS of the machine where the containers are installed. Obviously, only with this, we already have a significant and reductive use of the resources of our machine. Also, due to the fact that there is no OS in the containers, they are much lighter and faster to load.
+But, we need containers for what? If we need to reduce costs, it would be enough to install our applications directly on the server operating system, would not it?! Well, we have many other advantages.
+
+What happens if two applications installed in the same OS needs the same network port? What if an application consumes too many resources (memory, CPU), harming other applications? And if one application need a distinct configuration (language, database, etc.)? All these questions have their solutions and answers without the use of containers. Basically, we have to separate and configure each of the applications. And for this, the containers make all the work much easier!
