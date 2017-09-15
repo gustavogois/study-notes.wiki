@@ -18,3 +18,7 @@ Containers also run on OSs too, but they don't need their own OSs, they share th
 But, we need containers for what? If we need to reduce costs, it would be enough to install our applications directly on the server operating system, would not it?! Well, we have many other advantages.
 
 What happens if two applications installed in the same OS needs the same network port? What if an application consumes too many resources (memory, CPU), harming other applications? And if one application need a distinct configuration (language, database, etc.)? All these questions have their solutions and answers without the use of containers. Basically, we have to separate and configure each of the applications. And for this, the containers make all the work much easier!
+
+# References
+
+- www.alura.com.br
