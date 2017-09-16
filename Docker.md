@@ -39,7 +39,7 @@ You can download and install from here: https://www.docker.com/community-edition
 
 We have many prerequisites for *Docker for Windows* related to the Windows versions. There is a reason: Docker runs over a micro virtual machine: Alpine Linux, where Docker Engine runs. But, the technology that make this possible, Hyper-V (Hypervisor), isn't presents in all Windows versions, just in some of them.  If your environment don't attends the prerequisites, you can install *Docker toolbox* (https://www.docker.com/products/docker-toolbox). *Docker Toolbox* will install all that is need, including Oracle VirtualBox. One difference is that with Docker for Windows we can use native termine to run the commands, and with *Docker Toolbox* we use *Docker Machine* to run the comands.
 
-I had some problems with *Docker Toolbox*. I use *Docker for Windows*.
+I had some problems with *Docker Toolbox*. I use *Docker for Windows*. If *Docker for Windows* and *Docker ToolBox* don't work, try Play Docker: http://host2.labs.play-with-docker.com/.
 
 # Docker in practice
 
