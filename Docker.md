@@ -55,7 +55,7 @@ I had some problems with *Docker Toolbox*. I use *Docker for Windows*.
         <td>Print docker version</td>
     </tr>
     <tr>
-        <td>docker run [*image_name*]</td>
+        <td>docker run [image_name]</td>
         <td>Run the image</td>
     </tr>
 </table>
