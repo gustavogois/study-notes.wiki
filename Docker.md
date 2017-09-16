@@ -48,6 +48,8 @@ I had some problems with *Docker Toolbox*. I use *Docker for Windows*. If *Docke
 - Images: images are instructions that Docker follows to create a container. There many images available on [Docker Hub](https://hub.docker.com/)
 - Layers: a Docker image is built up from a series of layers. Each layer represents an instruction in the image's Dockerfile. The layers are stacked on top of each other.
 
+
+
 ## Examples
 
 ### Hello World
