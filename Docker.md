@@ -15,10 +15,31 @@ It´s a good idea! So, what´s the problem? Well, to first, each virtual machine
 ## Containers
 
 Containers also run on OSs too, but they don't need their own OSs, they share the OS of the machine where the containers are installed. Obviously, only with this, we already have a significant and reductive use of the resources of our machine. Also, due to the fact that there is no OS in the containers, they are much lighter and faster to load.
-But, we need containers for what? If we need to reduce costs, it would be enough to install our applications directly on the server operating system, would not it?! Well, we have many other advantages.
+But, we need containers for what? If we need to reduce costs, it would be enough to install our applications directly on the server operating system, would not it?! Well, we have many other advantages using containers than install our applications directly on OS:
 
-What happens if two applications installed in the same OS needs the same network port? What if an application consumes too many resources (memory, CPU), harming other applications? And if one application need a distinct configuration (language, database, etc.)? All these questions have their solutions and answers without the use of containers. Basically, we have to separate and configure each of the applications. And for this, the containers make all the work much easier!
+- What happens if two applications installed in the same OS needs the same network port? 
+- What if an application consumes too many resources (memory, CPU), harming other applications? 
+- And if one application need a distinct configuration (language, database, etc.)? 
+
+All these questions have their solutions and answers without the use of containers. Basically, we have to separate and configure each of the applications. But, for this, the containers make all the work much easier!
+
+# Docker
+
+## Introduction
+
+Docker is a software container plataform that uses a set of technologies (Docker Engine, Docker Compose, Docker Swarm, Docker Hub, Docker Machine, for example) that makes easier deploy and execute our applications. With Docker we can build agile software delivery pipelines to ship new features faster, more securely and with confidence for both Linux, Windows Server, and Linux-on-mainframe apps.
+Docker automates the repetitive tasks of setting up and configuring development environments so that developers can focus os what matters: building software.
+
+Some services are paid, but most of them are free. Even the Docker project is available on Github: https://github.com/docker. 
+I installed Docker Community Edition for Windows (https://www.docker.com/community-edition) that is free.
+
+## Installation
+
+You can download and install from here: https://www.docker.com/community-edition. Docker is a service that runs in background. If you have success in your installation, the service will be running in background.
+
+We have many prerequisites for *Docker for Windows* related to the Windows versions. There is a reason: Docker runs over a micro virtual machine: Alpine Linux, where Docker Engine runs. But, the technology that make this possible, Hyper-V (Hypervisor), isn't presents in all Windows versions, just in some of them.  If your environment don't attends the prerequisites, you can install *Docker toolbox* (https://www.docker.com/products/docker-toolbox). *Docker Toolbox* will install all that is need, including Oracle VirtualBox. One difference is that with Docker for Windows we can use native termine to run the commands, and with *Docker Toolbox* we use *Docker Machine* to run the comands.
 
 # References
 
+- www.docker.com
 - www.alura.com.br
