@@ -43,7 +43,13 @@ I had some problems with *Docker Toolbox*. I use *Docker for Windows*. If *Docke
 
 # Docker in practice
 
-## Hello World
+## Images 
+
+Images are instructions that Docker follows to create a container. There many images available on [Docker Hub](https://hub.docker.com/)
+
+## Examples
+
+### Hello World
 
 ```docker run hello-world```
 
@@ -56,7 +62,7 @@ I had some problems with *Docker Toolbox*. I use *Docker for Windows*. If *Docke
     </tr>
     <tr>
         <td>docker run [image_name]</td>
-        <td>Run the image</td>
+        <td>Create a container from image_name</td>
     </tr>
 </table>
 
