@@ -51,11 +51,11 @@ I had some problems with *Docker Toolbox*. I use *Docker for Windows*.
 
 <table>
     <tr>
-        <td>```docker version```</td>
+        <td>docker version</td>
         <td>Print docker version</td>
     </tr>
     <tr>
-        <td>```docker run [*image_name*]```</td>
+        <td>docker run [*image_name*]</td>
         <td>Run the image</td>
     </tr>
 </table>
