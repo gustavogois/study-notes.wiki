@@ -34,10 +34,13 @@ The name of a variable, function, or class, should answer why it exists, what it
                 }
          </td>
          <td>
-                int elapsedTimeInDays;<br/>
-                int daysSinceCreation;<br/>
-                int daysSinceModification;<br/>
-                int fileAgeInDays;<br/>
+              public List<int[]> getFlaggedCells() {<br/>
+              &nbsp;&nbsp;&nbsp;&nbsp;List<int[]> flaggedCells = new ArrayList<int[]>();<br/>
+              &nbsp;&nbsp;&nbsp;&nbsp;for (int[] cell : gameBoard)<br/>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (cell[STATUS_VALUE] == FLAGGED)<br/>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;flaggedCells.add(cell);<br/>
+              &nbsp;&nbsp;&nbsp;&nbsp;return flaggedCells;<br/>
+              }
          </td>
     </tr>
 </table>
