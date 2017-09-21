@@ -43,5 +43,17 @@ The name of a variable, function, or class, should answer why it exists, what it
               }
          </td>
     </tr>
+<tr>
+         <td></td>
+         <td>
+              public List<Cell> getFlaggedCells() {<br/>
+              &nbsp;&nbsp;&nbsp;&nbsp;List<Cell> flaggedCells = new ArrayList<Cell>();<br/>
+              &nbsp;&nbsp;&nbsp;&nbsp;for (Cell cell : gameBoard)<br/>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (cell.isFlagged())<br/>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;flaggedCells.add(cell);<br/>
+              &nbsp;&nbsp;&nbsp;&nbsp;return flaggedCells;<br/>
+              }
+         </td>
+    </tr>
 </table>
 Choosing names that reveal intent can make it much easier to understand and change code.
