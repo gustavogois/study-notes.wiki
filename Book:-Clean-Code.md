@@ -60,4 +60,6 @@ Choosing names that reveal intent can make it much easier to understand and chan
 
 ## Avoid Disinformation
 
-Avoid leaving false clues that obscure the meaning of code. We should avoid words whose entrenched meanings vary from our intended meaning. Bad exemples: hp, aix, sco, ... They are the names of Unix platforms or variants. Even if you are coding a hypotenuse and hp looks like a good abbreviation, it could be disinformative.
+Avoid leaving false clues that obscure the meaning of code. We should avoid words whose entrenched meanings vary from our intended meaning. 
+- Bad examples: hp, aix, sco, ... They are the names of Unix platforms or variants. Even if you are coding a hypotenuse and hp looks like a good abbreviation, it could be disinformative.
+- Beware of using names which vary in small ways. How long does it take to spot the subtle difference between a ```XYZControllerForEfficientHandlingOfStrings``` in one module and, somewhere a little more distant, ```XYZControllerForEfficientStorageOfStrings```? The words have frightfully similar shapes.
