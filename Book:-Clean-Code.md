@@ -62,6 +62,6 @@ Choosing names that reveal intent can make it much easier to understand and chan
 
 Avoid leaving false clues that obscure the meaning of code. We should avoid words whose entrenched meanings vary from our intended meaning.
 
-Bad Examples:
-- hp, aix, sco, ... They are the names of Unix platforms or variants. Even if you are coding a hypotenuse and hp looks like a good abbreviation, it could be disinformative.
+Examples:
+- Bad exemples: hp, aix, sco, ... They are the names of Unix platforms or variants. Even if you are coding a hypotenuse and hp looks like a good abbreviation, it could be disinformative.
 - Do not refer to a grouping of accounts as an ```accountList``` unless it’s actually a ```List```. In this case, ```accountGroup``` or ```bunchOfAccounts``` or just plain ```accounts``` would be better.
