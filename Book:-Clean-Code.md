@@ -3,7 +3,6 @@
 # Meaningful Names
 
 The name of a variable, function, or class, should answer why it exists, what it does, and how it is used. If something requires a comment, then (*maybe*, in my oppinion) the name does not reveal its intente.
-<br/>
 <table>
     <tr>
          <td>
@@ -42,5 +41,4 @@ The name of a variable, function, or class, should answer why it exists, what it
          </td>
     </tr>
 </table>
-<br/>
 Choosing names that reveal intent can make it much easier to understand and change code.
