@@ -5,6 +5,7 @@ Note: In *Italyc* are my comments...
     - Make Meaningful Distinctions
     - Use Pronounceable Names
     - Use Searchable Names
+    - Avoid Encodings
 
 # Meaningful Names
 
@@ -127,3 +128,17 @@ int realDaysPerIdealDay = 4;
      sum += realTaskWeeks;
    }
 ```
+
+Note that sum, above, is not a particularly useful name but at least is searchable.
+
+## Avoid Encodings
+
+PhoneNumber phoneString; // name not changed when type changed!
+
+## Class Names
+
+Classes and objects should have noun or noun phrase names like Customer, WikiPage, Account, and AddressParser. Avoid words like Manager, Processor, Data, or Info in the name of a class. A class name should not be a verb.
+
+# Good Phrases
+
+- One difference between a smart programmer and a professional programmer is that the professional understands that clarity is king. Professionals use their powers for good and write code that others can understand.
