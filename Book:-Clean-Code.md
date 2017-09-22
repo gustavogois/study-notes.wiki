@@ -1,6 +1,9 @@
-# Good Practices
+- Meaningful Names
+    - Avoid Disinformation
+    - Make Meaningful Distinctions
+    - Use Pronounceable Names
 
-## Meaningful Names
+# Meaningful Names
 
 The name of a variable, function, or class, should answer why it exists, what it does, and how it is used. If something requires a comment, then (*maybe*, in my oppinion) the name does not reveal its intente.
 
@@ -50,14 +53,14 @@ public List<Cell> getFlaggedCells() {
     
 Choosing names that reveal intent can make it much easier to understand and change code.
 
-### Avoid Disinformation
+## Avoid Disinformation
 
 Avoid leaving false clues that obscure the meaning of code. We should avoid words whose entrenched meanings vary from our intended meaning. 
 - Bad examples: hp, aix, sco, ... They are the names of Unix platforms or variants. Even if you are coding a hypotenuse and hp looks like a good abbreviation, it could be disinformative.
 - Beware of using names which vary in small ways. How long does it take to spot the subtle difference between a ```XYZControllerForEfficientHandlingOfStrings``` in one module and, somewhere a little more distant, ```XYZControllerForEfficientStorageOfStrings```? The words have frightfully similar shapes.
 - Spelling similar concepts similarly is information. Using inconsistent spellings is disinformation. This may also impair the use of code completion. A truly awful example of disinformative names would be the use of lower-case L or uppercase O as variable names, especially in combination. The problem, of course, is that they look almost entirely like the constants one and zero.
 
-### Make Meaningful Distinctions
+## Make Meaningful Distinctions
 
 Programmers create problems for themselves when they write code solely to satisfy a compiler or interpreter. For example, because you can’t use the same name to refer to two different things in the same scope, you might be tempted to change one name in an arbitrary way.
 
@@ -77,7 +80,7 @@ This function reads much better when source and destination are used for the arg
     
 **Distinguish names in such a way that the reader knows what the differences offer.**
 
-### Use Pronounceable Names
+## Use Pronounceable Names
 
 If you can’t pronounce it, you can’t discuss it without sounding like an idiot. “Well, over here on the bee cee arr three cee enn tee we have a pee ess zee kyew int, see?”• This matters because programming is a social activity.
 
