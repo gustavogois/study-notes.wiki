@@ -109,7 +109,7 @@ class Customer {
 
 Single-letter names and numeric constants have a particular problem in that they are not easy to locate across a body of text. One might easily grep for •MAX_CLASSES_PER_STUDENT, but the number 7 could be more troublesome.
 
-Likewise, the name e is a poor choice for any variable for which a programmer might need to search. It is the most common letter in the English language and likely to show up in every passage of text in every program. My personal preference (** and my too **) is that single-letter names can ONLY be used as local variables inside short methods.
+Likewise, the name e is a poor choice for any variable for which a programmer might need to search. It is the most common letter in the English language and likely to show up in every passage of text in every program. My personal preference (*and my too*) is that single-letter names can ONLY be used as local variables inside short methods.
 
 ```
 for (int j=0; j<34; j++) {
