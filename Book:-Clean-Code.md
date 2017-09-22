@@ -77,4 +77,15 @@ This function reads much better when source and destination are used for the arg
     
 **Distinguish names in such a way that the reader knows what the differences offer.**
 
-### Use 
+### Use Pronounceable Names
+
+If you can’t pronounce it, you can’t discuss it without sounding like an idiot. “Well, over here on the bee cee arr three cee enn tee we have a pee ess zee kyew int, see?”• This matters because programming is a social activity.
+
+```
+class DtaRcrd102 {
+     private Date genymdhms;
+     private Date modymdhms;
+     private final String pszqint = ”102”;
+      /* … */
+   };
+```
