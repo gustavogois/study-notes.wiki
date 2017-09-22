@@ -8,6 +8,7 @@ Note: In *Italyc* are my comments...
     - Avoid Encodings
     - Class Names
     - Method Names
+    - Don't be cute
 - Good Phrases
 
 # Meaningful Names
@@ -154,6 +155,13 @@ is generally better than
 ```
 Complex fulcrumPoint = new Complex(23.0);
 ```
+Consider enforcing their use by making the corresponding constructors private.
+
+## Don't be cute
+
+If names are too clever, they will be memorable only to people who share the author’s sense of humor, and only as long as these people remember the joke. Will they know what the function named HolyHandGrenade is supposed to do? Sure, it’s cute, but maybe in this case DeleteItems might be a better name. Choose clarity over entertainment value.
+
+**Say what you mean. Mean what you say.**
 
 # Good Phrases
 
