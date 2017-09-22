@@ -74,4 +74,4 @@ public static void copyChars(char a1[], char a2[]) {
 This function reads much better when source and destination are used for the argument names
 - Noise words are another meaningless distinction. Imagine that you have a Product class. If you have another called ProductInfo or ProductData, you have made the names different without making them mean anything different. Info and Data are indistinct noise words like a, an, and the.
 - Noise words are redundant. The word variable should never appear in a variable name. The word table should never appear in a table name. How is NameString better than Name? Would a Name ever be a floating point number? If so, it breaks an earlier rule about disinformation. Imagine finding one class named Customer and another named CustomerObject. What should you understand as the distinction? Which one will represent the best path to a customer’s payment history?
-
+**Distinguish names in such a way that the reader knows what the differences offer.**
