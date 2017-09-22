@@ -63,3 +63,15 @@ Programmers create problems for themselves when they write code solely to satisf
 
 - ```klass``` because you can't use ```class```
 - It is not sufficient to add number series or noise words, even though the compiler is satisfied. If names must be different, then they should also mean something different. Number-series naming (a1, a2, .. aN) is the opposite of intentional naming. Such names are not disinformative—they are noninformative; they provide no clue to the author’s intention.
+- Consider:
+```
+public static void copyChars(char a1[], char a2[]) {
+     for (int i = 0; i < a1.length; i++) {
+       a2[i] = a1[i];
+     }
+   }
+```
+This function reads much better when source and destination are used for the argument names
+- Noise words are another meaningless distinction. Imagine that you have a Product class. If you have another called ProductInfo or ProductData, you have made the names different without making them mean anything different. Info and Data are indistinct noise words like a, an, and the.
+- Noise words are redundant. The word variable should never appear in a variable name. The word table should never appear in a table name. How is NameString better than Name? Would a Name ever be a floating point number? If so, it breaks an earlier rule about disinformation. Imagine finding one class named Customer and another named CustomerObject. What should you understand as the distinction? Which one will represent the best path to a customer’s payment history?
+
