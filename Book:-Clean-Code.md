@@ -13,6 +13,7 @@ Note: In *Italyc* are my comments...
     - Don't pun
     - Use Solution Domain Names
     - Add Meaningful Context
+    - Don’t Add Gratuitous Context
 - Good Phrases
 
 # Meaningful Names
