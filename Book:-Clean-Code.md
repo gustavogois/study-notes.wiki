@@ -9,6 +9,10 @@ Note: In *Italyc* are my comments...
     - Class Names
     - Method Names
     - Don't be cute
+    - Pick one word per concept
+    - Don't pun
+    - Use Solution Domain Names
+    - Add Meaningful Context
 - Good Phrases
 
 # Meaningful Names
@@ -159,9 +163,25 @@ Consider enforcing their use by making the corresponding constructors private.
 
 ## Don't be cute
 
-If names are too clever, they will be memorable only to people who share the author’s sense of humor, and only as long as these people remember the joke. Will they know what the function named HolyHandGrenade is supposed to do? Sure, it’s cute, but maybe in this case DeleteItems might be a better name. Choose clarity over entertainment value.
+If names are too clever, they will be memorable only to people who share the author’s sense of humor, and only as long as these people remember the joke. Will they know what the function named HolyHandGrenade is supposed to do? Sure, it’s cute, but maybe in this case DeleteItems might be a better name. Choose clarity over entertainment value. **Say what you mean. Mean what you say.**
 
-**Say what you mean. Mean what you say.**
+## Pick one word per concept
+
+For instance, it’s confusing to have fetch, retrieve, and get as equivalent methods of different classes. Likewise, it’s confusing to have a controller and a manager and a driver in the same code base. 
+
+## Don't pun 
+
+Avoid using the same word for two purposes. Using the same term for two different ideas is essentially a pun. 
+
+If you follow the “one word per concept” rule, you could end up with many classes that have, for example, an add method. As long as the parameter lists and return values of the various add methods are semantically equivalent, all is well. 
+
+However one might decide to use the word add for “consistency” when he or she is not in fact adding in the same sense. Let’s say we have many classes where add will create a new value by adding or concatenating two existing values. Now let’s say we are writing a new class that has a method that puts its single parameter into a collection. Should we call this method add? It might seem consistent because we have so many other add methods, but in this case, the semantics are different, so we should use a name like insert or append instead. To call the new method add would be a pun.
+
+## Use Solution Domain Names
+
+Remember that the people who read your code will be programmers. The name AccountVisitor means a great deal to a programmer who is familiar with the VISITOR pattern. What programmer would not know what a JobQueue was?
+
+## Add Meaningful Context
 
 
 
