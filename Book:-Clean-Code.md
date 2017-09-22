@@ -50,14 +50,14 @@ public List<Cell> getFlaggedCells() {
     
 Choosing names that reveal intent can make it much easier to understand and change code.
 
-## Avoid Disinformation
+### Avoid Disinformation
 
 Avoid leaving false clues that obscure the meaning of code. We should avoid words whose entrenched meanings vary from our intended meaning. 
 - Bad examples: hp, aix, sco, ... They are the names of Unix platforms or variants. Even if you are coding a hypotenuse and hp looks like a good abbreviation, it could be disinformative.
 - Beware of using names which vary in small ways. How long does it take to spot the subtle difference between a ```XYZControllerForEfficientHandlingOfStrings``` in one module and, somewhere a little more distant, ```XYZControllerForEfficientStorageOfStrings```? The words have frightfully similar shapes.
 - Spelling similar concepts similarly is information. Using inconsistent spellings is disinformation. This may also impair the use of code completion. A truly awful example of disinformative names would be the use of lower-case L or uppercase O as variable names, especially in combination. The problem, of course, is that they look almost entirely like the constants one and zero.
 
-## Make Meaningful Distinctions
+### Make Meaningful Distinctions
 
 Programmers create problems for themselves when they write code solely to satisfy a compiler or interpreter. For example, because you can’t use the same name to refer to two different things in the same scope, you might be tempted to change one name in an arbitrary way.
 
@@ -74,4 +74,7 @@ public static void copyChars(char a1[], char a2[]) {
 This function reads much better when source and destination are used for the argument names
 - Noise words are another meaningless distinction. Imagine that you have a Product class. If you have another called ProductInfo or ProductData, you have made the names different without making them mean anything different. Info and Data are indistinct noise words like a, an, and the.
 - Noise words are redundant. The word variable should never appear in a variable name. The word table should never appear in a table name. How is NameString better than Name? Would a Name ever be a floating point number? If so, it breaks an earlier rule about disinformation. Imagine finding one class named Customer and another named CustomerObject. What should you understand as the distinction? Which one will represent the best path to a customer’s payment history?
+    
 **Distinguish names in such a way that the reader knows what the differences offer.**
+
+### Use 
