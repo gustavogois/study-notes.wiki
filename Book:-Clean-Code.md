@@ -6,6 +6,7 @@ Note: In *Italyc* are my comments...
     - Use Pronounceable Names
     - Use Searchable Names
     - Avoid Encodings
+- Good Phrases
 
 # Meaningful Names
 
