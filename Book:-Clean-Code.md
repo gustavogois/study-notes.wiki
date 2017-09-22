@@ -1,7 +1,10 @@
+Note: In ** Italyc ** are my comments...
+
 - Meaningful Names
     - Avoid Disinformation
     - Make Meaningful Distinctions
     - Use Pronounceable Names
+    - Use Searchable Names
 
 # Meaningful Names
 
@@ -100,4 +103,27 @@ class Customer {
      private final String recordId = ”102”;
      /* … */
    };
+```
+
+## Use Searchable Names
+
+Single-letter names and numeric constants have a particular problem in that they are not easy to locate across a body of text. One might easily grep for •MAX_CLASSES_PER_STUDENT, but the number 7 could be more troublesome.
+
+Likewise, the name e is a poor choice for any variable for which a programmer might need to search. It is the most common letter in the English language and likely to show up in every passage of text in every program. My personal preference (** and my too **) is that single-letter names can ONLY be used as local variables inside short methods.
+
+```
+for (int j=0; j<34; j++) {
+     s += (t[j]*4)/5;
+   }
+```
+To
+```
+int realDaysPerIdealDay = 4;
+   const int WORK_DAYS_PER_WEEK = 5;
+   int sum = 0;
+   for (int j=0; j < NUMBER_OF_TASKS; j++) {
+     int realTaskDays = taskEstimate[j] * realDaysPerIdealDay;
+     int realTaskWeeks = (realdays / WORK_DAYS_PER_WEEK);
+     sum += realTaskWeeks;
+   }
 ```
