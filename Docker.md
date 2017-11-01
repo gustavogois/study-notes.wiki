@@ -28,6 +28,7 @@
     - ```docker rmi NOME_DA_IMAGEM``` - remove a imagem passada como parâmetro.
 - ```docker run -v "CAMINHO_VOLUME" NOME_DA_IMAGEM``` - cria um volume no respectivo caminho do container.
     - ```docker run -it -v "C:\tmp:/var/www" ubuntu```
+    obs.: Os dados ficam salvos no Docker Host
 - ```docker inspect ID_CONTAINER``` - retorna diversas informações sobre o container.
 - ```exit``` - sai do container
 
