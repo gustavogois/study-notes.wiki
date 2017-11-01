@@ -11,6 +11,7 @@
 - ```docker ps``` - exibe os containers em execução
     - ```docker ps -a``` - exibe todos os containers, em execução ou não
     - ```docker ps -q`` - para todos os containers de uma vez
+- ```docker images``` - lista as imagens já existentes
 - ```docker run```
     - ```docker run NOME_DA_IMAGEM``` - cria um container com a respectiva imagem passada como parâmetro.
     - ```docker run -d NOME_DA_IMAGEM``` - executamos-o sem atrelar o nosso terminal ao terminal do container
@@ -28,7 +29,11 @@
     - ```docker rmi NOME_DA_IMAGEM``` - remove a imagem passada como parâmetro.
 - ```docker run -v "CAMINHO_VOLUME" NOME_DA_IMAGEM``` - cria um volume no respectivo caminho do container.
     - ```docker run -it -v "C:\tmp:/var/www" ubuntu```
-    obs.: Os dados ficam salvos no Docker Host
+        - obs.: Os dados ficam salvos no Docker Host
+    - ```docker run -p 8080:3000 -v "c:/tmp/volume-exemplo:/var/www" -w "/var/www" node npm start```
+        - Mapeia a porta interna da aplicação (3000) para a porta 8080 do seu computador
+        - Mapeia o volume de c/tmp/volume-exemplo para /var/www
+        - working directory: -w indica o diretório onde os comandos node npm start devem ser executados
 - ```docker inspect ID_CONTAINER``` - retorna diversas informações sobre o container.
 - ```exit``` - sai do container
 
