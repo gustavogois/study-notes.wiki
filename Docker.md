@@ -26,6 +26,10 @@
 - ```docker rm ID_CONTAINER``` - remove o container com id em questão.
     - ```docker container prune``` - remove todos os containers que estão parados.
     - ```docker rmi NOME_DA_IMAGEM``` - remove a imagem passada como parâmetro.
+- ```docker run -v "CAMINHO_VOLUME" NOME_DA_IMAGEM``` - cria um volume no respectivo caminho do container.
+    - ```docker run -it -v "C:\tmp:/var/www" ubuntu```
+- ```docker inspect ID_CONTAINER``` - retorna diversas informações sobre o container.
+- ```exit``` - sai do container
 
 ## Interpolação de comandos
 - ```docker stop $(docker ps -q)```
