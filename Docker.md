@@ -73,5 +73,8 @@ EXPOSE $PORT
 
 # Comunicação entre containers
 
-- Por default, todos os containers rodam no mesmo container
-- ```hostname -i``` - exibe o ip do container, uma vez executado no terminal ligado a um container
+- É muito comum utilizarmos vários containers para uma mesma aplicação: load balance, app, database, etc.
+- Por default, todos os containers rodam na mesma rede
+    - ```hostname -i``` - exibe o ip do container, uma vez executado no terminal ligado a um container
+    - ```apt get update && apt get install -y iputils-ping``` - instala o comando ping, uma vez que a imagem ubuntu possuí apenas o básico
+    - É possível fazer pings entre os containers que estão na rede default do Docker, através do IP de cada um. Mas o Docker não permite que possamos utilizar os nomes dos containers para estabelecer a comunicação entre eles.
