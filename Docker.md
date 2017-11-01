@@ -46,14 +46,17 @@
 ```
 FROM node:latest
 MAINTAINER Gustavo Gois
+ENV NODE_ENV=production
+ENV PORT=3000
 COPY . /var/www
 WORKDIR /var/www
 RUN npm install
 ENTRYPOINT npm start
-EXPOSE 3000
+EXPOSE $PORT
 ```
     - FROM: a partir de qual imagem está criando a imagem atual
     - MAINTAINER: mantenedor da imagem que está sendo criada
+    - ENV: seta variáveis de ambiente
     - COPY: copia os arquivos desse diretório (.) para /var/www
     - WORKDIR: diretório de trabalho
     - RUN: comandos a serem executados, nesse caso, de instalação de pacotes do node. Lembrando que como setamos o WORKDIR, os pacotes serão instalados nesse diretório.
