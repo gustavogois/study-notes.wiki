@@ -70,3 +70,8 @@ EXPOSE $PORT
 - Lembrar que:
     - as imagens são read-only sempre
     - um container é uma instância de uma imagem
+
+# Comunicação entre containers
+
+- Por default, todos os containers rodam no mesmo container
+- ```hostname -i``` - exibe o ip do container, uma vez executado no terminal ligado a um container
