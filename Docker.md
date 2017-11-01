@@ -67,3 +67,6 @@ EXPOSE $PORT
 - ```docker push gustavogois/node```
     - Obs.: É preciso ter feito login
 - ```docker pull <nome_da_imagem>``` - atualiza a imagem no computador local a partir do docker hub
+- Lembrar que:
+    - as imagens são read-only sempre
+    - um container é uma instância de uma imagem
