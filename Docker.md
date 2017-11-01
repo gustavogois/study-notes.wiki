@@ -76,5 +76,12 @@ EXPOSE $PORT
 - É muito comum utilizarmos vários containers para uma mesma aplicação: load balance, app, database, etc.
 - Por default, todos os containers rodam na mesma rede
     - ```hostname -i``` - exibe o ip do container, uma vez executado no terminal ligado a um container
-    - ```apt get update && apt get install -y iputils-ping``` - instala o comando ping, uma vez que a imagem ubuntu possuí apenas o básico
+    - ```apt-get update && apt-get install -y iputils-ping``` - instala o comando ping, uma vez que a imagem ubuntu possuí apenas o básico
     - É possível fazer pings entre os containers que estão na rede default do Docker, através do IP de cada um. Mas o Docker não permite que possamos utilizar os nomes dos containers para estabelecer a comunicação entre eles.
+
+## Criando as próprias redes
+
+- Em sua própria rede é possível comunicar com os containers utilizando os nomes
+- ```docker network create --driver bridge minha-rede```
+    - ```docker network ls``` - lista as redes
+- ```docker run -it --name meu-container-ubuntu --network minha-rede ubuntu```
