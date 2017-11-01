@@ -26,6 +26,7 @@
     - ```docker stop -t 0 $(docker ps -q)``` - permite definir o tempo que deseja-se aguardar, nesse caso zero.
 - ```docker rm ID_CONTAINER``` - remove o container com id em questão.
     - ```docker container prune``` - remove todos os containers que estão parados.
+    - ```docker rm -f ID``` - pára e remove
     - ```docker rmi NOME_DA_IMAGEM``` - remove a imagem passada como parâmetro.
 - ```docker run -v "CAMINHO_VOLUME" NOME_DA_IMAGEM``` - cria um volume no respectivo caminho do container.
     - ```docker run -it -v "C:\tmp:/var/www" ubuntu```
@@ -39,3 +40,24 @@
 
 ## Interpolação de comandos
 - ```docker stop $(docker ps -q)```
+
+## Criar imagens
+- Criar arquivo dockerfile
+```
+FROM node:latest
+MAINTAINER Gustavo Gois
+COPY . /var/www
+WORKDIR /var/www
+RUN npm install
+ENTRYPOINT npm start
+EXPOSE 3000
+```
+    - FROM: a partir de qual imagem está criando a imagem atual
+    - MAINTAINER: mantenedor da imagem que está sendo criada
+    - COPY: copia os arquivos desse diretório (.) para /var/www
+    - WORKDIR: diretório de trabalho
+    - RUN: comandos a serem executados, nesse caso, de instalação de pacotes do node. Lembrando que como setamos o WORKDIR, os pacotes serão instalados nesse diretório.
+    - ENTRYPOINT: comando inicial que deve ser executado quando a imagem estiver pronta.
+    - EXPOSE: porta da aplicação que rodará na imagem
+- ```docker build -f dockerfile -t gustavogois/node .```
+    - ```docker run -d -p 8080:3000 gustavogois/node```
