@@ -10,15 +10,22 @@
 - ```docker version``` - exibe a versão do docker.
 - ```docker ps``` - exibe os containers em execução
     - ```docker ps -a``` - exibe todos os containers, em execução ou não
+    - ```docker ps -q`` - para todos os containers de uma vez
 - ```docker run```
     - ```docker run NOME_DA_IMAGEM``` - cria um container com a respectiva imagem passada como parâmetro.
     - ```docker run -d NOME_DA_IMAGEM``` - executamos-o sem atrelar o nosso terminal ao terminal do container
     - ```docker run -it NOME_DA_IMAGEM``` - conecta o terminal que estamos utilizando com o do container.
     - ```docker run -d -P --name NOME dockersamples/static-site``` - ao executar, dá um nome ao container.
-    - ```docker run -d -p 12345:80 dockersamples/static-site``` - define uma porta específica para ser atribuída à porta 80 do container, neste caso 12345.
+    - ```docker run -d -p 12345:80 dockersamples/static-site``` - define uma porta específica para ser atribuída à porta 80 do container, neste caso 12345. (se não definir uma porta específica, o Docker atribuirá uma porta qualquer)
+    - ```docker run -d -P -e AUTHOR="Douglas Q" dockersamples/static-site``` - atribuir valor a uma variável de ambiente
+- ```docker port id``` - Verifica o mapeamento de portas internas e externas
 - ```docker start ID_CONTAINER``` - inicia o container com id em questão.
     - ```docker start -a -i ID_CONTAINER``` - inicia o container com id em questão e integra os terminais, além de permitir interação entre ambos.
 - ```docker stop ID_CONTAINER``` - interrompe o container com id em questão.
+    - ```docker stop -t 0 $(docker ps -q)``` - permite definir o tempo que deseja-se aguardar, nesse caso zero.
 - ```docker rm ID_CONTAINER``` - remove o container com id em questão.
     - ```docker container prune``` - remove todos os containers que estão parados.
     - ```docker rmi NOME_DA_IMAGEM``` - remove a imagem passada como parâmetro.
+
+## Interpolação de comandos
+- ```docker stop $(docker ps -q)```
