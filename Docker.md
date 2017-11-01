@@ -64,3 +64,6 @@ EXPOSE $PORT
     - EXPOSE: porta da aplicação que rodará na imagem
 - ```docker build -f dockerfile -t gustavogois/node .```
     - ```docker run -d -p 8080:3000 gustavogois/node```
+- ```docker push gustavogois/node```
+    - Obs.: É preciso ter feito login
+- ```docker pull <nome_da_imagem>``` - atualiza a imagem no computador local a partir do docker hub
