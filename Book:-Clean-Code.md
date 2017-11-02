@@ -1,6 +1,8 @@
 # Functions
 
-## Flag Arguments: Flag arguments are ugly. It immediately complicates the signature of the method, loudly proclaiming that this function does more than one thing. It does one thing if the flag is true and another if the flag is false!
+## Flag Arguments
+
+Flag arguments are ugly. It immediately complicates the signature of the method, loudly proclaiming that this function does more than one thing. It does one thing if the flag is true and another if the flag is false!
     
 *My note: It's better split a function that use a flag argument in two: one for the true case and another for the false case.*
 
@@ -42,9 +44,18 @@ You should be able to run all the unit tests with just one command. Being able t
 
 - Functions should have a small number of arguments. No argument is best, followed by one, two, and three. More than three is very questionable and should be avoided with prejudice.
     
-- Arguments are even harder from a testing point of view. Imagine the difficulty of writing all the test cases to ensure that all the various combinations of arguments work properly. 
+- Arguments are even harder from a testing point of view. Imagine the difficulty of writing all the test cases to ensure that all the various combinations of arguments work properly. *my note: in my view, this isn't the strongest argument for this point, althought important. The strongest argument for me is the ease of understanding what the function does.*
     
+- When a function seems to need more than two or three arguments, it is likely that some of those arguments ought to be wrapped into a class of their own.
+
+### F2: Output Arguments
+
+- Output arguments are counterintuitive. Readers expect arguments to be inputs, not outputs. If your function must change the state of something, have it change the state of the object it is called on.
+
 - Output arguments are harder to understand than input arguments. When we read a function, we are used to the idea of information going in to the function through arguments and out through the return value. We don’t usually expect information to be going out through the arguments. So output arguments often cause us to do a double-take. **If a function is going to transform its input argument, the transformation should appear as the return value.**
+
+
+
 
 
 # Series Book
