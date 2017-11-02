@@ -1,21 +1,3 @@
-Note: In *Italyc* are my comments...
-
-- Meaningful Names
-    - Avoid Disinformation
-    - Make Meaningful Distinctions
-    - Use Pronounceable Names
-    - Use Searchable Names
-    - Avoid Encodings
-    - Class Names
-    - Method Names
-    - Don't be cute
-    - Pick one word per concept
-    - Don't pun
-    - Use Solution Domain Names
-    - Add Meaningful Context
-    - Don’t Add Gratuitous Context
-- Good Phrases
-
 # Meaningful Names
 
 The name of a variable, function, or class, should answer why it exists, what it does, and how it is used. If something requires a comment, then (*maybe*, in my oppinion) the name does not reveal its intente.
@@ -194,6 +176,21 @@ In an imaginary application called “Gas Station Deluxe,” it is a bad idea to
 
 The names accountAddress and customerAddress are fine names for instances of the class Address but could be poor names for classes. Address is a fine name for a class.
 
+# Function
+
+## Small
+
+- The first rule of functions is that they should be small. The second rule of functions is that they should be smaller than that.
+- Lines should not be 150 characters long. Functions should not be 100 lines long. Functions should hardly ever be 20 lines long.
+
+## Blocks and Indenting
+
+Blocks within if statements, else statements, while statements, and so on should be one line long. Probably that line should be a function call. Not only does this keep the enclosing function small, but it also adds documentary value because the function called within the block can have a nicely descriptive name.
+    
+This also implies that functions should not be large enough to hold nested structures. Therefore, the indent level of a function should not be greater than one or two. This, of course, makes the functions easier to read and understand.
+
+
 # Good Phrases
 
 - One difference between a smart programmer and a professional programmer is that the professional understands that clarity is king. Professionals use their powers for good and write code that others can understand.
+
