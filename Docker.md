@@ -97,4 +97,12 @@ Na imagem douglasq/alura-books, não há muito mistério. Ela possui o arquivo s
     
 No Dockerfile da imagem, também não há mistério, é basicamente o que vimos no vídeo anterior. Por fim, temos as rotas, que são duas: a rota /, que carrega os livros e os exibe na página, e a rota /seed, que salva os livros no banco de dados.
     
-2) Executar o container 
+2) Executar o container do BD:
+
+```docker run -d --name meu-mongo --network minha-rede mongo```
+
+3) Executar o container da aplicação
+
+```docker run --network minha-rede -d -p 8080:3000 douglasq/alura-books:cap05```
+    
+Agora, acessamos a página http://localhost:8080/seed/ para salvar os livros no banco de dados. Após isso, acessamos a página http://localhost:8080/ e vemos os dados livros são extraídos do banco e são exibidos na página. 
