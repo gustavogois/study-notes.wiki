@@ -106,3 +106,23 @@ No Dockerfile da imagem, também não há mistério, é basicamente o que vimos 
 ```docker run --network minha-rede -d -p 8080:3000 douglasq/alura-books:cap05```
     
 Agora, acessamos a página http://localhost:8080/seed/ para salvar os livros no banco de dados. Após isso, acessamos a página http://localhost:8080/ e vemos os dados livros são extraídos do banco e são exibidos na página. 
+
+# Docker Compose
+
+- Utiliza um arquivo de texto com a extensão .yml ou .yaml
+- A aplicação que iremos utilizar como exemplo possuí um Nginx como load balancer, conversando com algumas instâncias de meu servidor e uma instância de BD.
+    - server.js - servidor Node, que se conecta ao MongoDB
+    - alura-books.dockerfile - cria a imagem da aplicação
+    - nginx.dockerfile - imagem customizada do nginx
+```
+FROM nginx:latest
+MAINTAINER Douglas Quintanilha
+COPY /public /var/www/public
+COPY /docker/config/nginx.conf /etc/nginx/nginx.conf
+RUN chmod 755 -R /var/www/public
+EXPOSE 80 443
+ENTRYPOINT ["nginx"]
+# Parametros extras para o entrypoint
+CMD ["-g", "daemon off;"]
+```
+        - Na pasta public estão os css e as páginas estáticas.Copia justamente para o nginx porque o nginx será o responsável para distribuir essas páginas.
