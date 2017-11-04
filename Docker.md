@@ -85,3 +85,16 @@ EXPOSE $PORT
 - ```docker network create --driver bridge minha-rede```
     - ```docker network ls``` - lista as redes
 - ```docker run -it --name meu-container-ubuntu --network minha-rede ubuntu```
+
+# Exemplo de uma aplicação web com acesso ao BD
+
+1) Baixar as imagens:
+```
+docker pull douglasq/alura-books:cap05
+docker pull mongo
+```
+Na imagem douglasq/alura-books, não há muito mistério. Ela possui o arquivo server.js, que carrega algumas dependências e módulos que são instalados no momento em que rodamos a imagem. Esse arquivo carrega também as configurações do banco, que diz onde o banco de dados estará hosteado, no caso o seu host será meu-mongo, e o database, com nome de alura-books. Então, quando formos rodar o container de MongoDB, seu nome deverá ser meu-mongo. Além disso, o arquivo realiza a conexão com o banco, configura a porta que será utilizada (3000) e levanta o servidor .
+    
+No Dockerfile da imagem, também não há mistério, é basicamente o que vimos no vídeo anterior. Por fim, temos as rotas, que são duas: a rota /, que carrega os livros e os exibe na página, e a rota /seed, que salva os livros no banco de dados.
+    
+2) Executar o container 
